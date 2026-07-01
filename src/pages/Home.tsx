@@ -44,9 +44,10 @@ export default function Home() {
   return (
     <>
       <SkillsMarquee />
-      <BannerCarousel />
 
       <Hero />
+
+      <BannerCarousel />
 
       {/* ── MARQUEE ── */}
       <div className="manifesto">

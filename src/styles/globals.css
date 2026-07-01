@@ -64,16 +64,7 @@
     font-family: var(--font-display); font-weight: 700; font-size: 1.2rem;
     color: var(--text); text-decoration: none; letter-spacing: -0.02em;
   }
-  .nav-logo span { color: var(--green-bright); }
-  .logo-mark {
-    width: 32px; height: 32px;
-    background: linear-gradient(135deg, var(--green), var(--green-deep));
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600;
-    color: #fff;
-    box-shadow: 0 4px 10px rgba(16,137,154,0.25);
-  }
+
   .nav-links { display: flex; gap: 32px; list-style: none; }
   .nav-links a {
     font-size: 0.875rem; font-weight: 500;
@@ -260,10 +251,10 @@
   }
   .stat-num {
     font-family: var(--font-display); font-size: 2.1rem; font-weight: 700;
-    color: var(--text); letter-spacing: -0.03em; display: block;
+    color: #0E3A34; letter-spacing: -0.03em; display: block;
   }
-  .stat-num span { color: var(--green-deep); }
-  .stat-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; margin-top: 4px; font-weight: 600; }
+  .stat-num span { color: #0E3A34; }
+  .stat-label { font-size: 0.76rem; color: #164B43; text-transform: uppercase; letter-spacing: 0.07em; margin-top: 4px; font-weight: 600; }
 
   /* ── PREMIUM SKILLS MARQUEE ── */
   .skills-marquee-section {
@@ -1477,9 +1468,44 @@
     gap: 0; margin-top: 64px; position: relative;
   }
   .how-steps::before {
-    content: ''; position: absolute;
-    top: 40px; left: 10%; right: 10%; height: 1px;
-    background: linear-gradient(90deg, transparent, var(--green), var(--rose-deep), var(--green), transparent);
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    border-radius: 999px;
+    background: linear-gradient(
+      90deg,
+      #de5769 0%,
+      #d96a7f 12%,
+      #c56f88 24%,
+      #9b86a0 38%,
+      #5faab8 52%,
+      #18b7c8 66%,
+      #de5769 78%,
+      #b87997 88%,
+      #18b7c8 100%
+    );
+    background-size: 220% 100%;
+    box-shadow:
+      0 0 6px rgba(222, 87, 105, 0.22),
+      0 0 8px rgba(24, 183, 200, 0.24);
+    animation: timelineGlowMove 8s ease-in-out infinite alternate;
+    z-index: 0;
+  }
+  .how-steps .step {
+    position: relative;
+    z-index: 1;
+  }
+  .how-steps .step-circle {
+    position: relative;
+    z-index: 2;
+  }
+
+  @keyframes timelineGlowMove {
+    0%   { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
   }
   .step {
     display: flex; flex-direction: column; align-items: center;
@@ -2029,11 +2055,8 @@
     box-shadow: 0 4px 32px rgba(0,0,0,0.25) !important;
   }
   .nav-logo { color: #F3FAFA !important; }
-  .nav-logo span { color: #18B7C8 !important; }
-  .logo-mark {
-    background: linear-gradient(135deg, #10899A, #18B7C8) !important;
-    color: #fff !important;
-  }
+
+
   .nav-links a { color: #B8CDD0 !important; }
   .nav-links a:hover { color: #18B7C8 !important; }
   .nav-cta {
@@ -2189,15 +2212,7 @@
     color: #E8848F !important;
   }
 
-  /* ── HOW IT WORKS ── */
-  .how-steps::before {
-    background: linear-gradient(90deg,
-      transparent,
-      rgba(24,183,200,0.45),
-      rgba(222,87,105,0.30),
-      rgba(24,183,200,0.45),
-      transparent) !important;
-  }
+  /* ── HOW IT WORKS (dark mode) ── */
   .step-circle {
     background: #1C3F47 !important;
     border-color: rgba(255,255,255,0.12) !important;
@@ -2695,4 +2710,95 @@
   .course-detail-page .course-module-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Final navbar logo setup */
+
+.nav-logo.logo-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  line-height: 0 !important;
+  gap: 0 !important;
+}
+
+/* Since current logo image has white background, make it look intentional */
+.nav-logo.logo-brand .site-logo {
+  height: 46px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-radius: 10px !important;
+  padding: 4px 8px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16) !important;
+}
+
+/* Hide old Dx/text logo if any old style remains */
+.logo-mark,
+.nav-logo .logo-mark,
+.nav-logo span {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .nav-logo.logo-brand .site-logo {
+    height: 38px !important;
+    padding: 3px 6px !important;
+  }
+}
+
+/* FINAL FIX: Make hero stat card text darker and readable */
+
+.hero-stat,
+.hero-stat-card,
+.stat-card,
+.hero-stats .card {
+  color: #0b2f2a !important;
+}
+
+.hero-stat h3,
+.hero-stat h2,
+.hero-stat .stat-value,
+.hero-stat-card h3,
+.hero-stat-card h2,
+.hero-stat-card .stat-value,
+.stat-card h3,
+.stat-card h2,
+.stat-card .stat-value,
+.hero-stats h3,
+.hero-stats h2,
+.hero-stats .stat-value {
+  color: #07352f !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #07352f !important;
+}
+
+.hero-stat p,
+.hero-stat span,
+.hero-stat .stat-label,
+.hero-stat-card p,
+.hero-stat-card span,
+.hero-stat-card .stat-label,
+.stat-card p,
+.stat-card span,
+.stat-card .stat-label,
+.hero-stats p,
+.hero-stats span,
+.hero-stats .stat-label {
+  color: #164b43 !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #164b43 !important;
+}
+
+/* Specific override for light stat cards */
+.hero-stats * {
+  opacity: 1 !important;
+}
+
+.hero-stats strong,
+.hero-stats b {
+  color: #07352f !important;
+  -webkit-text-fill-color: #07352f !important;
 }

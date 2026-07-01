@@ -3,10 +3,14 @@ import { Link } from 'react-router-dom';
 export default function Navbar() {
   return (
     <nav>
-      <Link className="nav-logo" to="/">
-        <div className="logo-mark">Dx</div>
-        Duxes<span>Academy</span>
+      <Link className="nav-logo logo-brand" to="/">
+        <img
+          src="/images/duxes-academy-logo.png"
+          alt="Duxes Academy"
+          className="site-logo"
+        />
       </Link>
+
       <ul className="nav-links">
         <li>
           <Link to="/courses">Courses</Link>
@@ -21,14 +25,6 @@ export default function Navbar() {
           <Link to="/alumni">Alumni</Link>
         </li>
       </ul>
-      <a
-        href="https://duxesacademy.com/webinar"
-        className="nav-cta"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Join Free Webinar →
-      </a>
     </nav>
   );
 }
