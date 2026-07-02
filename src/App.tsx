@@ -9,6 +9,7 @@ import AiTools from './pages/AiTools';
 import Alumni from './pages/Alumni';
 import Checkout from './pages/Checkout';
 import CourseDetails from './pages/CourseDetails';
+import ProjectDetails from './pages/ProjectDetails';
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="/courses" element={<Courses />} />
         <Route path="/courses/:slug" element={<CourseDetails />} />
         <Route path="/projects" element={<Projects />} />
+        <Route path="/projects/:slug" element={<ProjectDetails />} />
         <Route path="/ai-tools" element={<AiTools />} />
         <Route path="/alumni" element={<Alumni />} />
         <Route path="/checkout/:courseId" element={<Checkout />} />
