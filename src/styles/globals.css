@@ -2991,3 +2991,12 @@
   text-decoration: none;
   cursor: pointer;
 }
+
+/* ── Image container placeholder fill — prevents a blank/transparent
+   flash (which can look like overlapping text) while a lazy-loaded
+   course or project card image is still loading. Purely additive: the
+   height/position rules on these classes are untouched. ── */
+.proj-img,
+.course-img-wrap {
+  background: var(--surface);
+}
