@@ -3332,3 +3332,19 @@
     padding: 24px;
   }
 }
+
+/* ── Payment error message on the registration forms ── */
+.register-page .form-error {
+  background: rgba(222, 87, 105, 0.1);
+  border: 1px solid rgba(222, 87, 105, 0.3);
+  color: var(--rose-deep, #DE5769);
+  font-size: 0.85rem;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+.register-page .form-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

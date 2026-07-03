@@ -1,6 +1,7 @@
 import { useState, FormEvent } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getCourseById } from '../data/courses';
+import { loadRazorpayScript, createOrder, verifyPayment } from '../lib/razorpay';
 
 interface FormState {
   name: string;
@@ -8,28 +9,76 @@ interface FormState {
   phone: string;
 }
 
+type Status = 'idle' | 'processing' | 'success' | 'error';
+
 export default function Checkout() {
   const { courseId } = useParams<{ courseId: string }>();
   const course = courseId ? getCourseById(courseId) : undefined;
 
   const [form, setForm] = useState<FormState>({ name: '', email: '', phone: '' });
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<Status>('idle');
+  const [errorMessage, setErrorMessage] = useState('');
 
-  // TODO: Payment gateway integration (Razorpay / Stripe)
-  // 1. On submit, call POST /api/create-order with
-  //    { courseId, name, email, phone, amount: course.offerPrice } to get an order/session id.
-  // 2. Open the Razorpay/Stripe checkout widget with that order id.
-  // 3. On success, call POST /api/verify-payment with the payment signature
-  //    returned by the gateway to confirm and unlock enrollment.
-  // 4. On failure, show an error state and allow retry.
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    // Placeholder — no backend call yet, just captures the details client-side.
-    // Example future implementation:
-    //   const order = await fetch('/api/create-order', { method: 'POST', body: JSON.stringify({ courseId, ...form }) });
-    //   openRazorpayCheckout(order);
-    console.log('TODO: send registration to backend:', { courseId, ...form });
-    setSubmitted(true);
+    if (!course) return;
+
+    setStatus('processing');
+    setErrorMessage('');
+
+    try {
+      const scriptLoaded = await loadRazorpayScript();
+      if (!scriptLoaded) {
+        throw new Error('Could not load payment gateway. Check your connection and try again.');
+      }
+
+      // No amount is sent from the client — the backend looks up the
+      // price for course.id itself, so the amount charged always exactly
+      // matches the price shown on this page.
+      const order = await createOrder({
+        courseId: course.id,
+        name: form.name,
+        email: form.email,
+        phone: form.phone,
+      });
+
+      const razorpay = new window.Razorpay({
+        key: order.keyId,
+        amount: order.amount,
+        currency: order.currency,
+        name: 'Duxes Academy',
+        description: order.description,
+        order_id: order.orderId,
+        prefill: { name: form.name, email: form.email, contact: form.phone },
+        theme: { color: '#10899A' },
+        handler: async (response) => {
+          try {
+            const result = await verifyPayment({
+              ...response,
+              courseId: course.id,
+              name: form.name,
+              email: form.email,
+              phone: form.phone,
+            });
+            setStatus(result.verified ? 'success' : 'error');
+            if (!result.verified) {
+              setErrorMessage('Payment could not be verified. Please contact support before retrying.');
+            }
+          } catch {
+            setStatus('error');
+            setErrorMessage('Payment succeeded but verification failed. Please contact support.');
+          }
+        },
+        modal: {
+          ondismiss: () => setStatus('idle'),
+        },
+      });
+
+      razorpay.open();
+    } catch (err) {
+      setStatus('error');
+      setErrorMessage(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
+    }
   };
 
   if (!course) {
@@ -79,14 +128,14 @@ export default function Checkout() {
             </div>
           </div>
 
-          {submitted ? (
+          {status === 'success' ? (
             <div className="register-form-card register-success">
               <div className="register-success-icon">✓</div>
               <h3>You're registered!</h3>
               <p>
-                Thanks, {form.name.split(' ')[0] || 'there'}. Our team will reach
-                out to <strong>{form.email}</strong> within 24 hours to confirm
-                your seat in <strong>{course.title}</strong>.
+                Thanks, {form.name.split(' ')[0] || 'there'}. A confirmation has
+                been sent to <strong>{form.email}</strong> for{' '}
+                <strong>{course.title}</strong>.
               </p>
               <Link to="/courses" className="btn-ghost">
                 Browse More Courses
@@ -104,6 +153,7 @@ export default function Checkout() {
                   placeholder="Your full name"
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  disabled={status === 'processing'}
                 />
               </div>
               <div className="form-group">
@@ -115,6 +165,7 @@ export default function Checkout() {
                   placeholder="you@example.com"
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
+                  disabled={status === 'processing'}
                 />
               </div>
               <div className="form-group">
@@ -126,14 +177,22 @@ export default function Checkout() {
                   placeholder="+91 98765 43210"
                   value={form.phone}
                   onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                  disabled={status === 'processing'}
                 />
               </div>
-              <button type="submit" className="enroll-btn form-submit-btn">
-                Submit Registration
+
+              {status === 'error' && errorMessage && (
+                <p className="form-error">{errorMessage}</p>
+              )}
+
+              <button type="submit" className="enroll-btn form-submit-btn" disabled={status === 'processing'}>
+                {status === 'processing'
+                  ? 'Opening secure checkout…'
+                  : `Pay ₹${course.offerPrice.toLocaleString()} & Register`}
               </button>
               <p className="form-disclaimer">
-                No payment is collected here yet — our team will contact you to
-                complete enrollment.
+                Payments are processed securely by Razorpay. We never store
+                your card details.
               </p>
             </form>
           )}

@@ -47,7 +47,7 @@ export default function Home() {
 
       <Hero />
 
-      <BannerCarousel />
+      {/* <BannerCarousel /> */}
 
       {/* ── MARQUEE ── */}
       <div className="manifesto">
