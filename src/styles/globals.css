@@ -47,7 +47,7 @@
     line-height: 1.6;
   }
 
-  /* ── NAV ── */
+  /* â”€â”€ NAV â”€â”€ */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     display: flex; align-items: center; justify-content: space-between;
@@ -83,7 +83,7 @@
   }
   .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(16,137,154,0.35); }
 
-  /* ── HERO ── */
+  /* â”€â”€ HERO â”€â”€ */
   .hero {
     min-height: auto;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -256,7 +256,7 @@
   .stat-num span { color: #0E3A34; }
   .stat-label { font-size: 0.76rem; color: #164B43; text-transform: uppercase; letter-spacing: 0.07em; margin-top: 4px; font-weight: 600; }
 
-  /* ── PREMIUM SKILLS MARQUEE ── */
+  /* â”€â”€ PREMIUM SKILLS MARQUEE â”€â”€ */
   .skills-marquee-section {
     margin-top: 68px;
     padding: 12px 5% 0;
@@ -323,7 +323,7 @@
     text-shadow: 0 1px 12px rgba(13,42,51,0.22);
   }
   .skills-marquee-item::after {
-    content: '◆';
+    content: 'â—†';
     color: var(--rose-deep);
     font-size: 0.54rem;
     line-height: 1;
@@ -334,7 +334,7 @@
     to { transform: translateX(-50%); }
   }
 
-  /* ── BANNER CAROUSEL ── */
+  /* â”€â”€ BANNER CAROUSEL â”€â”€ */
   .banner-section {
     padding: 28px 0 0;
     background: var(--bg);
@@ -361,7 +361,7 @@
     overflow: hidden;
     display: flex; align-items: center;
   }
-  /* Each slide gets its own rich gradient + decorative blobs — no dependency on external images */
+  /* Each slide gets its own rich gradient + decorative blobs â€” no dependency on external images */
   .banner-slide.bs-1 {
     background-image:
       linear-gradient(95deg, rgba(13,42,51,0.92) 0%, rgba(13,42,51,0.72) 32%, rgba(13,42,51,0.18) 60%, rgba(13,42,51,0.05) 100%),
@@ -1023,7 +1023,7 @@
     .course-launch-topic:nth-child(-n+2) { border-top: 0; }
   }
 
-  /* ── BANNER SLIDES — IMAGE BANNERS (uploaded promotional images) ── */
+  /* â”€â”€ BANNER SLIDES â€” IMAGE BANNERS (uploaded promotional images) â”€â”€ */
   .banner-slide.bs-1,
   .banner-slide.bs-2,
   .banner-slide.bs-3,
@@ -1069,7 +1069,7 @@
     }
   }
 
-  /* ── PAGE HERO (internal pages) ── */
+  /* â”€â”€ PAGE HERO (internal pages) â”€â”€ */
   .page-hero {
     padding: 148px 5% 64px;
     text-align: center;
@@ -1122,7 +1122,7 @@
   .page-breadcrumb a { color: var(--green-deep); text-decoration: none; font-weight: 600; }
   .page-breadcrumb a:hover { text-decoration: underline; }
 
-  /* ── MANIFESTO BAND ── */
+  /* â”€â”€ MANIFESTO BAND â”€â”€ */
   .manifesto {
     background: linear-gradient(90deg, var(--green-deep), var(--green-bright));
     padding: 28px 5%;
@@ -1140,7 +1140,7 @@
   @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   .marquee-sep { color: rgba(255,255,255,0.5); }
 
-  /* ── PHILOSOPHY ── */
+  /* â”€â”€ PHILOSOPHY â”€â”€ */
   .section { padding: 112px 5%; }
   .section-eyebrow {
     font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600;
@@ -1161,7 +1161,7 @@
   }
   .section-title .rose { color: var(--rose-deep); }
 
-  /* ── PHILOSOPHY REDESIGN ── */
+  /* â”€â”€ PHILOSOPHY REDESIGN â”€â”€ */
   .philo-intro {
     display: grid; grid-template-columns: 1fr 1fr;
     gap: 48px; margin-bottom: 64px; align-items: end;
@@ -1272,7 +1272,7 @@
     .philo-example { grid-column: 1 / 3; }
   }
 
-  /* ── COURSES ── */
+  /* â”€â”€ COURSES â”€â”€ */
   .courses-section {
     padding: 112px 5%;
     background: var(--bg3);
@@ -1416,7 +1416,7 @@
   .course-card:nth-child(4) .enroll-btn { background: linear-gradient(135deg, #9B5FD9, #7C3AED); box-shadow: 0 4px 12px rgba(124,58,237,0.22); }
   .course-card:nth-child(4) .enroll-btn:hover { box-shadow: 0 8px 20px rgba(124,58,237,0.32); }
 
-  /* ── WHAT YOU WILL BUILD ── */
+  /* â”€â”€ WHAT YOU WILL BUILD â”€â”€ */
   .build-section {
     padding: 112px 5%;
     background: var(--bg2);
@@ -1458,7 +1458,7 @@
     color: var(--rose-deep); letter-spacing: 0.04em;
   }
 
-  /* ── HOW IT WORKS ── */
+  /* â”€â”€ HOW IT WORKS â”€â”€ */
   .how-section {
     padding: 112px 5%;
     background: var(--bg2);
@@ -1539,7 +1539,7 @@
   }
   .step p { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
 
-  /* ── AI TOOLS ── */
+  /* â”€â”€ AI TOOLS â”€â”€ */
   .tools-section {
     padding: 112px 5%;
     background: var(--bg3);
@@ -1584,13 +1584,13 @@
     font-size: 0.88rem; color: var(--text);
   }
   .tool-list li::before {
-    content: '→';
+    content: 'â†’';
     color: var(--green-deep); font-weight: 700; font-size: 0.8rem;
     flex-shrink: 0;
   }
   .tool-icon { font-size: 2rem; margin-bottom: 12px; }
 
-  /* ── TESTIMONIALS ── */
+  /* â”€â”€ TESTIMONIALS â”€â”€ */
   .testimonials {
     padding: 112px 5%;
     background: var(--bg2);
@@ -1660,7 +1660,7 @@
   }
   .li-link:hover { transform: scale(1.1); box-shadow: 0 4px 12px rgba(10,102,194,0.4); }
 
-  /* ── LIVE PROJECTS ── */
+  /* â”€â”€ LIVE PROJECTS â”€â”€ */
   .projects-section {
     padding: 112px 5%;
     background: var(--bg2);
@@ -1717,7 +1717,7 @@
     position: absolute; inset: 0;
     background: linear-gradient(to bottom, rgba(16,35,26,0.04) 40%, rgba(16,35,26,0.72) 100%);
   }
-  /* Status badge — top-left */
+  /* Status badge â€” top-left */
   .proj-status {
     position: absolute; top: 14px; left: 14px;
     display: inline-flex; align-items: center; gap: 6px;
@@ -1734,7 +1734,7 @@
   }
   .proj-status-dot.amber { background: #D9912E; }
   .proj-status-dot.blue  { background: #4A75C2; }
-  /* Tech stack chips — bottom of image */
+  /* Tech stack chips â€” bottom of image */
   .proj-stack {
     position: absolute; bottom: 12px; left: 12px; right: 12px;
     display: flex; gap: 6px; flex-wrap: wrap;
@@ -1803,7 +1803,7 @@
     .proj-card.featured .proj-img { height: 200px; }
   }
 
-  /* ── CTA SECTION ── */
+  /* â”€â”€ CTA SECTION â”€â”€ */
   .cta-section {
     padding: 120px 5%;
     text-align: center;
@@ -1852,7 +1852,7 @@
   }
   .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 
-  /* ── FOOTER ── */
+  /* â”€â”€ FOOTER â”€â”€ */
   footer {
     background: var(--bg3); border-top: 1px solid var(--border);
     padding: 60px 5% 32px;
@@ -1881,7 +1881,7 @@
     font-family: var(--font-mono); font-size: 0.75rem; color: var(--dim);
   }
 
-  /* ── SCROLL REVEAL ── */
+  /* â”€â”€ SCROLL REVEAL â”€â”€ */
   .reveal {
     opacity: 0; transform: translateY(24px);
     transition: opacity 0.6s ease, transform 0.6s ease;
@@ -1892,7 +1892,7 @@
   .reveal-delay-3 { transition-delay: 0.3s; }
   .reveal-delay-4 { transition-delay: 0.4s; }
 
-  /* ── RESPONSIVE ── */
+  /* â”€â”€ RESPONSIVE â”€â”€ */
   @media (max-width: 900px) {
     .how-steps { grid-template-columns: 1fr 1fr; gap: 32px; }
     .how-steps::before { display: none; }
@@ -1924,7 +1924,7 @@
 
 
 
-  /* ─────────────────────────────────────────────
+  /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
      PREMIUM SOFT DARK PALETTE
      Main bg:    #0E1F24   (dark teal-navy, not black)
      Secondary:  #122A30
@@ -1934,9 +1934,9 @@
      Accent:     #DE5769
      Text:       #F3FAFA   Muted: #B8CDD0   Dim: #8FA8AC
      Border:     rgba(255,255,255,0.10)
-  ───────────────────────────────────────────── */
+  â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
-  /* ── CSS VARIABLE OVERRIDES scoped to darkened sections ── */
+  /* â”€â”€ CSS VARIABLE OVERRIDES scoped to darkened sections â”€â”€ */
   #courses,
   #courses ~ section,
   #courses ~ *,
@@ -1972,12 +1972,12 @@
     --rose-deep:    #DE5769;
   }
 
-  /* ── MERGED PAGE SECTION DIVIDERS ── */
+  /* â”€â”€ MERGED PAGE SECTION DIVIDERS â”€â”€ */
   .merged-page-section {
     border-top: 1px solid rgba(255,255,255,0.07) !important;
   }
 
-  /* ── SECTION BACKGROUNDS — soft dark, not black ── */
+  /* â”€â”€ SECTION BACKGROUNDS â€” soft dark, not black â”€â”€ */
   section.hero {
     background:
       radial-gradient(ellipse 1000px 560px at 50% -8%, rgba(24,183,200,0.16) 0%, transparent 62%),
@@ -2025,7 +2025,7 @@
       #0E1F24 !important;
   }
 
-  /* ── GRID OVERLAYS — very subtle ── */
+  /* â”€â”€ GRID OVERLAYS â€” very subtle â”€â”€ */
   .hero-grid {
     background-image:
       linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
@@ -2048,7 +2048,7 @@
     background: radial-gradient(circle, rgba(222,87,105,0.08) 0%, transparent 70%) !important;
   }
 
-  /* ── NAVBAR — premium dark glass ── */
+  /* â”€â”€ NAVBAR â€” premium dark glass â”€â”€ */
   nav {
     background: rgba(14,31,36,0.82) !important;
     border-bottom: 1px solid rgba(255,255,255,0.09) !important;
@@ -2070,7 +2070,7 @@
     transform: translateY(-1px) !important;
   }
 
-  /* ── HERO CONTENT ── */
+  /* â”€â”€ HERO CONTENT â”€â”€ */
   .hero h1,
   .hero-headline { color: #F3FAFA !important; }
   .hero p,
@@ -2091,7 +2091,7 @@
   .stat-num   { color: #18B7C8 !important; }
   .stat-label { color: #B8CDD0 !important; }
 
-  /* ── BUTTONS ── */
+  /* â”€â”€ BUTTONS â”€â”€ */
   .btn-primary {
     background: linear-gradient(135deg, #10899A 0%, #18B7C8 100%) !important;
     color: #fff !important;
@@ -2113,7 +2113,7 @@
     color: #18B7C8 !important;
   }
 
-  /* ── SECTION EYEBROWS / LABELS ── */
+  /* â”€â”€ SECTION EYEBROWS / LABELS â”€â”€ */
   .section-eyebrow,
   .section-label,
   .label-text { color: #18B7C8 !important; }
@@ -2121,7 +2121,7 @@
     background: linear-gradient(90deg, #DE5769, #18B7C8) !important;
   }
 
-  /* ── SECTION TITLES ── */
+  /* â”€â”€ SECTION TITLES â”€â”€ */
   .section-title,
   .courses-header h2,
   .section h2,
@@ -2146,7 +2146,7 @@
   }
   .section-title .rose { color: #DE5769 !important; }
 
-  /* ── COURSE CARDS ── */
+  /* â”€â”€ COURSE CARDS â”€â”€ */
   .course-card {
     background: #17343A !important;
     border-color: rgba(255,255,255,0.10) !important;
@@ -2190,7 +2190,7 @@
   .course-meta    { color: #8FA8AC !important; }
   .course-meta strong { color: #F3FAFA !important; }
 
-  /* ── BUILD CARDS ── */
+  /* â”€â”€ BUILD CARDS â”€â”€ */
   .build-card {
     background: #17343A !important;
     border-color: rgba(255,255,255,0.10) !important;
@@ -2212,7 +2212,7 @@
     color: #E8848F !important;
   }
 
-  /* ── HOW IT WORKS (dark mode) ── */
+  /* â”€â”€ HOW IT WORKS (dark mode) â”€â”€ */
   .step-circle {
     background: #1C3F47 !important;
     border-color: rgba(255,255,255,0.12) !important;
@@ -2225,7 +2225,7 @@
   .step h4 { color: #F3FAFA !important; }
   .step p   { color: #B8CDD0 !important; }
 
-  /* ── AI TOOLS BENTO ── */
+  /* â”€â”€ AI TOOLS BENTO â”€â”€ */
   .tool-card {
     background: #17343A !important;
     border-color: rgba(255,255,255,0.10) !important;
@@ -2247,7 +2247,7 @@
   .tool-card h3 { color: #F3FAFA !important; }
   .tool-card p  { color: #B8CDD0 !important; }
 
-  /* ── LIVE PROJECTS ── */
+  /* â”€â”€ LIVE PROJECTS â”€â”€ */
   .proj-card {
     background: #17343A !important;
     border-color: rgba(255,255,255,0.10) !important;
@@ -2274,7 +2274,7 @@
   .proj-footer { border-top-color: rgba(255,255,255,0.08) !important; }
   .proj-avatars .pa { border-color: #17343A !important; }
 
-  /* ── PAGE HEROES (Live Cohort, AI-Augmented, Alumni) ── */
+  /* â”€â”€ PAGE HEROES (Live Cohort, AI-Augmented, Alumni) â”€â”€ */
   .page-hero-badge {
     background: rgba(24,183,200,0.10) !important;
     border-color: rgba(24,183,200,0.28) !important;
@@ -2284,7 +2284,7 @@
   .page-hero .ph-accent { color: #18B7C8 !important; }
   .page-hero p    { color: #B8CDD0 !important; }
 
-  /* ── TESTIMONIALS ── */
+  /* â”€â”€ TESTIMONIALS â”€â”€ */
   .testi-card {
     background: #17343A !important;
     border-color: rgba(255,255,255,0.10) !important;
@@ -2307,7 +2307,7 @@
   .avatar       { border-color: rgba(255,255,255,0.14) !important; }
   .testi-card:hover .avatar { border-color: #18B7C8 !important; }
 
-  /* ── PHILOSOPHY / SECTION ── */
+  /* â”€â”€ PHILOSOPHY / SECTION â”€â”€ */
   .section h2 { color: #F3FAFA !important; }
   .section p  { color: #B8CDD0 !important; }
   .philosophy-card,
@@ -2319,7 +2319,7 @@
   .philosophy-card h3, .phil-card h3 { color: #F3FAFA !important; }
   .philosophy-card p,  .phil-card p  { color: #B8CDD0 !important; }
 
-  /* ── CTA SECTION ── */
+  /* â”€â”€ CTA SECTION â”€â”€ */
   .cta-section h2 { color: #F3FAFA !important; }
   .cta-section p  { color: #B8CDD0 !important; }
   .cta-box {
@@ -2329,21 +2329,21 @@
   }
   .cta-label { color: #8FA8AC !important; }
 
-  /* ── MISC ACCENTS ── */
+  /* â”€â”€ MISC ACCENTS â”€â”€ */
   .section-line,
   .divider { background: rgba(255,255,255,0.09) !important; }
   .label-slash { color: rgba(24,183,200,0.40) !important; }
   .career-reference-frame { background: transparent !important; }
 
-  /* ── SCROLLBAR — soft dark teal ── */
+  /* â”€â”€ SCROLLBAR â€” soft dark teal â”€â”€ */
   * { scrollbar-color: rgba(24,183,200,0.35) rgba(18,42,48,0.60); }
   ::-webkit-scrollbar       { width: 5px; }
   ::-webkit-scrollbar-track { background: #122A30; }
   ::-webkit-scrollbar-thumb { background: rgba(24,183,200,0.38); border-radius: 4px; }
   ::-webkit-scrollbar-thumb:hover { background: rgba(24,183,200,0.60); }
 
-/* ─────────────────────────────────────────────
-   SPACING FIX — post-Courses sections were built as
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   SPACING FIX â€” post-Courses sections were built as
    standalone "page" sections (each starting with a
    .page-hero meant to sit right under the fixed navbar,
    padding-top: 148px) and are now stacked back-to-back
@@ -2351,8 +2351,8 @@
    clearance on top of the previous section's own bottom
    padding (112-120px), producing very large gaps.
    This override only tightens vertical padding on those
-   specific sections — no layout, color, or content changes.
-   ───────────────────────────────────────────── */
+   specific sections â€” no layout, color, or content changes.
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .page-hero {
   padding-top: 72px;
   padding-bottom: 56px;
@@ -2383,13 +2383,13 @@
   }
 }
 
-/* ─────────────────────────────────────────────
-   COURSE DETAILS PAGE — scoped under .course-detail-page
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   COURSE DETAILS PAGE â€” scoped under .course-detail-page
    New styles only; reuses .page-hero / .section / .cta-section /
    .btn-primary / .btn-ghost / .hero-actions from the existing
    design system so it stays visually consistent with the rest
    of the site (dark navy background, teal accents, coral CTA).
-   ───────────────────────────────────────────── */
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 .course-detail-page .course-detail-hero {
   padding-bottom: 40px;
@@ -2452,7 +2452,7 @@
   text-decoration: line-through;
 }
 
-/* ── Overview meta cards ── */
+/* â”€â”€ Overview meta cards â”€â”€ */
 .course-detail-page .course-meta-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -2499,7 +2499,7 @@
   line-height: 1.4;
 }
 
-/* ── About / Audience / Prerequisites blocks ── */
+/* â”€â”€ About / Audience / Prerequisites blocks â”€â”€ */
 .course-detail-page .course-info-block {
   max-width: 860px;
   margin: 0 auto 48px;
@@ -2542,7 +2542,7 @@
   background: var(--green-bright);
 }
 
-/* ── Learning outcomes checklist ── */
+/* â”€â”€ Learning outcomes checklist â”€â”€ */
 .course-detail-page .outcome-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -2585,7 +2585,7 @@
   margin: 0;
 }
 
-/* ── Modules timeline/grid ── */
+/* â”€â”€ Modules timeline/grid â”€â”€ */
 .course-detail-page .course-module-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -2635,7 +2635,7 @@
   margin: 0;
 }
 
-/* ── Suggested hardware / tools ── */
+/* â”€â”€ Suggested hardware / tools â”€â”€ */
 .course-detail-page .course-tool-badges {
   display: flex;
   flex-wrap: wrap;
@@ -2667,7 +2667,7 @@
   flex-shrink: 0;
 }
 
-/* ── Not found state ── */
+/* â”€â”€ Not found state â”€â”€ */
 .course-detail-page .course-not-found {
   text-align: center;
   padding: 160px 5% 120px;
@@ -2683,7 +2683,7 @@
   margin-bottom: 28px;
 }
 
-/* ── Responsive ── */
+/* â”€â”€ Responsive â”€â”€ */
 @media (max-width: 1024px) {
   .course-detail-page .course-meta-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -2803,14 +2803,14 @@
   -webkit-text-fill-color: #07352f !important;
 }
 
-/* ─────────────────────────────────────────────
-   PROJECT DETAILS PAGE — scoped under .project-detail-page
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   PROJECT DETAILS PAGE â€” scoped under .project-detail-page
    Fully self-contained: uses the same premium dark palette as
    the rest of the site (bg #0E1F24 / #122A30, cards #17343A,
-   teal #10899A–#18B7C8, coral accent #DE5769) with hardcoded
+   teal #10899Aâ€“#18B7C8, coral accent #DE5769) with hardcoded
    values so it renders correctly regardless of where it's
    mounted in the DOM.
-   ───────────────────────────────────────────── */
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .project-detail-page {
   background: #0E1F24;
 }
@@ -2981,10 +2981,10 @@
   .project-detail-page .course-detail-badge { font-size: 0.72rem; padding: 6px 12px; }
 }
 
-/* ── proj-card-link: wraps the clickable part of a project card (image +
+/* â”€â”€ proj-card-link: wraps the clickable part of a project card (image +
    body) so it can link to /projects/:slug without nesting an <a> inside
    the footer's external GitHub link. display:contents keeps it invisible
-   to the existing .proj-card layout rules — no other card CSS changes. ── */
+   to the existing .proj-card layout rules â€” no other card CSS changes. â”€â”€ */
 .proj-card-link {
   display: contents;
   color: inherit;
@@ -2992,25 +2992,25 @@
   cursor: pointer;
 }
 
-/* ── Image container placeholder fill — prevents a blank/transparent
+/* â”€â”€ Image container placeholder fill â€” prevents a blank/transparent
    flash (which can look like overlapping text) while a lazy-loaded
    course or project card image is still loading. Purely additive: the
-   height/position rules on these classes are untouched. ── */
+   height/position rules on these classes are untouched. â”€â”€ */
 .proj-img,
 .course-img-wrap {
   background: var(--surface);
 }
 
-/* ─────────────────────────────────────────────
-   COURSE DETAILS PAGE — alignment fix v3
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   COURSE DETAILS PAGE â€” alignment fix v3
    Section backgrounds stay full-width. Content is
    centered via a capped inner wrapper on each grid.
    Eyebrows, headings, and all three card grids
    (meta / outcomes / modules) are all centered and
    consistent. Responsive at 1024px and 640px.
-   ───────────────────────────────────────────── */
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
-/* Full-bleed section — background spans viewport, padding provides gutter */
+/* Full-bleed section â€” background spans viewport, padding provides gutter */
 .course-detail-page .section {
   max-width: none !important;
   margin-left: 0 !important;
@@ -3040,7 +3040,7 @@
   margin-bottom: 40px !important;
 }
 
-/* ── "At a glance" — 5 cards, centered row ── */
+/* â”€â”€ "At a glance" â€” 5 cards, centered row â”€â”€ */
 .course-detail-page .course-meta-grid {
   display: grid !important;
   grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
@@ -3050,7 +3050,7 @@
   margin-right: auto !important;
 }
 
-/* ── "What you'll be able to do" — 2-col checklist ── */
+/* â”€â”€ "What you'll be able to do" â€” 2-col checklist â”€â”€ */
 .course-detail-page .outcome-grid {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -3060,7 +3060,7 @@
   margin-right: auto !important;
 }
 
-/* ── "Course modules" — auto-fill responsive grid ── */
+/* â”€â”€ "Course modules" â€” auto-fill responsive grid â”€â”€ */
 .course-detail-page .course-module-grid {
   display: grid !important;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
@@ -3101,7 +3101,7 @@
   margin-right: auto !important;
 }
 
-/* ── Responsive breakpoints ── */
+/* â”€â”€ Responsive breakpoints â”€â”€ */
 @media (max-width: 1024px) {
   .course-detail-page .course-meta-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
@@ -3128,13 +3128,13 @@
 
 
 
-/* ─────────────────────────────────────────────
-   PROJECT DETAILS PAGE — alignment fix
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   PROJECT DETAILS PAGE â€” alignment fix
    Mirrors the course-detail-page alignment rules
    for the "What's built" (Key Features) section
    which uses the same .section / .section-eyebrow /
    .section-title / .outcome-grid class names.
-   ───────────────────────────────────────────── */
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 /* Full-bleed section with gutter padding */
 .project-detail-page .section {
@@ -3146,7 +3146,7 @@
   box-sizing: border-box !important;
 }
 
-/* Eyebrow centered — override global inline-flex */
+/* Eyebrow centered â€” override global inline-flex */
 .project-detail-page .section-eyebrow {
   display: flex !important;
   width: 100% !important;
@@ -3155,7 +3155,7 @@
   margin-bottom: 14px !important;
 }
 
-/* Section heading centered — override global max-width: 640px / no margin:auto */
+/* Section heading centered â€” override global max-width: 640px / no margin:auto */
 .project-detail-page .section-title {
   display: block !important;
   width: 100% !important;
@@ -3210,14 +3210,14 @@
   }
 }
 
-/* ─────────────────────────────────────────────
-   REGISTRATION PAGES — scoped under .register-page
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   REGISTRATION PAGES â€” scoped under .register-page
    Used by /checkout/:courseId (course-specific) and
    /register (generic Apply Now). Reuses .page-hero,
    .course-card, .btn-primary/.btn-ghost/.enroll-btn from
-   the existing design system — only new styles here are
+   the existing design system â€” only new styles here are
    the form inputs and the two-column layout.
-   ───────────────────────────────────────────── */
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 .register-page .register-layout {
   display: grid;
@@ -3333,7 +3333,7 @@
   }
 }
 
-/* ── Payment error message on the registration forms ── */
+/* â”€â”€ Payment error message on the registration forms â”€â”€ */
 .register-page .form-error {
   background: rgba(222, 87, 105, 0.1);
   border: 1px solid rgba(222, 87, 105, 0.3);
@@ -3347,4 +3347,73 @@
 .register-page .form-submit-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+}
+
+/* FINAL CLEAN FIX: Project card status badge visibility â€” single dot only */
+
+.proj-status {
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #07352f !important;
+  -webkit-text-fill-color: #07352f !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.09em !important;
+  text-transform: uppercase !important;
+  border-radius: 999px !important;
+  padding: 7px 16px !important;
+  border: 1px solid rgba(24, 183, 200, 0.22) !important;
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+}
+
+.proj-status,
+.proj-status * {
+  color: #07352f !important;
+  -webkit-text-fill-color: #07352f !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Stop the extra CSS-generated dot that caused two blinking signals */
+.proj-status::before,
+.projects-grid [class*="status"]::before,
+.projects-grid [class*="Status"]::before,
+.project-card [class*="status"]::before,
+.project-card [class*="Status"]::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Keep only the original dot inside the badge */
+.proj-status-dot {
+  width: 9px !important;
+  height: 9px !important;
+  min-width: 9px !important;
+  min-height: 9px !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+  flex: 0 0 auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: #18b7c8 !important;
+  box-shadow:
+    0 0 0 3px rgba(24, 183, 200, 0.16),
+    0 0 10px rgba(24, 183, 200, 0.65) !important;
+  animation: pulse 2s infinite !important;
+}
+
+.proj-status-dot.amber {
+  background: #f6b44b !important;
+  box-shadow:
+    0 0 0 3px rgba(246, 180, 75, 0.16),
+    0 0 10px rgba(246, 180, 75, 0.65) !important;
+}
+
+.proj-status-dot.blue {
+  background: #7aa7ff !important;
+  box-shadow:
+    0 0 0 3px rgba(122, 167, 255, 0.16),
+    0 0 10px rgba(122, 167, 255, 0.65) !important;
 }
