@@ -9,6 +9,7 @@ import Projects from './pages/Projects';
 import AiTools from './pages/AiTools';
 import Alumni from './pages/Alumni';
 import Checkout from './pages/Checkout';
+import Register from './pages/Register';
 import CourseDetails from './pages/CourseDetails';
 import ProjectDetails from './pages/ProjectDetails';
 
@@ -28,6 +29,7 @@ export default function App() {
         <Route path="/ai-tools" element={<AiTools />} />
         <Route path="/alumni" element={<Alumni />} />
         <Route path="/checkout/:courseId" element={<Checkout />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
       <Footer />
     </>

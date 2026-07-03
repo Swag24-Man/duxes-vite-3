@@ -50,14 +50,9 @@ export default function CourseDetails() {
         </div>
 
         <div className="hero-actions">
-          <a
-            href={course.registerUrl}
-            className="btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Register Now ↗
-          </a>
+          <Link to={`/checkout/${course.id}`} className="btn-primary">
+            Register Now
+          </Link>
           <a
             href={CONTACT_URL}
             className="btn-ghost"
@@ -200,14 +195,9 @@ export default function CourseDetails() {
           <h2>{course.ctaTitle}</h2>
           <p>{course.ctaDescription}</p>
           <div className="cta-actions">
-            <a
-              href={course.registerUrl}
-              className="btn-primary"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Register Now ↗
-            </a>
+            <Link to={`/checkout/${course.id}`} className="btn-primary">
+              Register Now
+            </Link>
             <a
               href={CONTACT_URL}
               className="btn-ghost"

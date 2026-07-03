@@ -75,14 +75,9 @@ export default function Hero() {
       </p>
 
       <div className="hero-actions">
-        <a
-          href="https://duxesacademy.com/workshop"
-          className="btn-primary"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Apply Now — ₹99 Masterclass ↗
-        </a>
+        <Link to="/register" className="btn-primary">
+          Apply Now — ₹99 Masterclass
+        </Link>
         <Link to="/courses" className="btn-ghost">
           Explore Programs
         </Link>
